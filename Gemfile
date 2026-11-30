@@ -26,5 +26,5 @@ group :development, :debug do
 end
 
 group :development, :lint do
-  gem 'rubocop', '~> 1.92'
+  gem 'rubocop', '~> 1.93'
 end
